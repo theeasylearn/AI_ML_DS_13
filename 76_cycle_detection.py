@@ -76,12 +76,6 @@ def has_cycle_directed(total_vertices, edges):
 
     # No cycle exists anywhere in the graph.
     return []
-
-
-# ------------------------------------------
-# Example of a Directed Graph
-# ------------------------------------------
-
 total_vertices = 9
 
 directed_edges = [
@@ -97,7 +91,6 @@ directed_edges = [
     (6, 4),
     (7, 8)
 ]
-
 cycle = has_cycle_directed(total_vertices, directed_edges)
 
 if len(cycle) > 0:
