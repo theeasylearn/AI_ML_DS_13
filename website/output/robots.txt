@@ -1,0 +1,7 @@
+# Patel Trading Co. robots.txt
+# Replace https://REPLACE-WITH-OFFICIAL-DOMAIN.example with the verified live domain before deployment.
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://REPLACE-WITH-OFFICIAL-DOMAIN.example/sitemap.xml

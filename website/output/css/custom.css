@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Patel Trading Co. — Custom Category & Utility Styles
+   ========================================================================== */
+
+/* Category Page Visual Accents & Guidance Cards */
+.guidance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.guidance-card {
+  background-color: var(--pt-white);
+  border: 1px solid var(--pt-border);
+  border-radius: var(--pt-radius-md);
+  padding: 28px 26px;
+  box-shadow: var(--pt-shadow-sm);
+}
+
+.guidance-card h2,
+.guidance-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.guidance-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--pt-radius-sm);
+  background-color: var(--pt-aqua-soft);
+  color: var(--pt-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Swatch & Material Showcase Strip (Fabrics, Wallpapers, Blinds) */
+.swatch-showcase {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.swatch-tile {
+  background-color: var(--pt-white);
+  border: 1px solid var(--pt-border);
+  border-radius: var(--pt-radius-md);
+  overflow: hidden;
+  box-shadow: var(--pt-shadow-sm);
+}
+
+.swatch-tile img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.swatch-tile__caption {
+  padding: 16px 18px;
+}
+
+.swatch-tile__caption h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+/* Related Categories Bar */
+.related-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.related-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--pt-radius-pill);
+  border: 1px solid var(--pt-border);
+  background-color: var(--pt-white);
+  color: var(--pt-navy);
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+
+.related-chip:hover {
+  background-color: var(--pt-navy);
+  border-color: var(--pt-navy);
+  color: var(--pt-white);
+}
+
+/* Collections Group Anchor Tabs */
+.collection-group-block + .collection-group-block {
+  margin-top: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--pt-border);
+}
+
+/* Shop by Space Room Block */
+.space-pill-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.space-pill-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 7px 16px;
+  border-radius: var(--pt-radius-pill);
+  background-color: var(--pt-aqua-soft);
+  border: 1px solid var(--pt-aqua);
+  color: var(--pt-navy);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.space-pill-link:hover {
+  background-color: var(--pt-teal);
+  border-color: var(--pt-teal);
+  color: var(--pt-white);
+}
+
+/* Category Inquiry Strip */
+.category-cta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 32px;
+  border-radius: var(--pt-radius-md);
+  background-color: var(--pt-aqua);
+}
+
+/* 404 Page */
+.not-found-box {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 48px 28px;
+  background-color: var(--pt-aqua-soft);
+  border-radius: var(--pt-radius-lg);
+}
+
+.not-found-box__code {
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  color: var(--pt-teal);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+@media screen and (max-width: 860px) {
+  .guidance-grid,
+  .swatch-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .category-cta-strip {
+    padding: 24px 20px;
+  }
+}
+
+/* Reduced Motion Support (WCAG 2.2 AA & Video Requirement) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

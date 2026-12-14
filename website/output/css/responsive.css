@@ -1,0 +1,219 @@
+/* ==========================================================================
+   Patel Trading Co. — Responsive Stylesheet
+   Verified across 320px, 360px, 390px, 430px, 768px, 1024px,
+   1280px, 1440px, 1920px, and 2560px viewports.
+   ========================================================================== */
+
+/* Large Desktops (1920px - 2560px+) */
+@media screen and (min-width: 1600px) {
+  .container {
+    max-width: 1360px;
+  }
+
+  .hero-slide {
+    min-height: 620px;
+  }
+}
+
+/* Laptop / Small Desktop (1024px - 1199px) */
+@media screen and (max-width: 1199px) {
+  .nav-list {
+    gap: 16px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 1fr 1fr 1.2fr;
+    gap: 24px;
+  }
+}
+
+/* Tablet Landscape & Below (<= 1024px) */
+@media screen and (max-width: 1024px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .video-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pillar-item:nth-child(2) {
+    border-right: 0;
+  }
+
+  .pillar-item:nth-child(1),
+  .pillar-item:nth-child(2) {
+    border-bottom: 1px solid var(--pt-border);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+}
+
+/* Tablet Portrait (<= 860px) */
+@media screen and (max-width: 860px) {
+  .section {
+    padding-block: 56px;
+  }
+
+  .editorial-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .editorial-split--reverse .editorial-split__media {
+    order: 0;
+  }
+
+  .cards-grid,
+  .cards-grid--3,
+  .brand-cards-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* Large & Standard Mobile (<= 639px: 430px, 390px, 360px, 320px) */
+@media screen and (max-width: 639px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .section {
+    padding-block: 44px;
+  }
+
+  .header-inner {
+    min-height: 68px;
+    gap: 10px;
+  }
+
+  .header-actions .btn--visit-header {
+    display: none;
+  }
+
+  .brand-logo__name {
+    font-size: 1.04rem;
+  }
+
+  .brand-logo__sub {
+    font-size: 0.65rem;
+  }
+
+  .hero-slide {
+    min-height: 460px;
+  }
+
+  .hero-slide__content {
+    padding-block: 40px;
+  }
+
+  .hero-box {
+    padding: 24px 20px;
+  }
+
+  .hero-slider .swiper-button-prev,
+  .hero-slider .swiper-button-next {
+    display: none;
+  }
+
+  .cards-grid,
+  .cards-grid--3,
+  .cards-grid--2,
+  .brand-cards-grid,
+  .gallery-grid,
+  .pillars-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-item {
+    border-right: 0;
+    border-bottom: 1px solid var(--pt-border);
+  }
+
+  .pillar-item:last-child {
+    border-bottom: 0;
+  }
+
+  .cta-banner {
+    padding: 40px 20px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-group .btn {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .faq-question {
+    padding: 16px 4px;
+    font-size: 1rem;
+  }
+
+  .faq-answer {
+    padding: 0 4px 18px 34px;
+  }
+
+  .floating-whatsapp__label {
+    display: none;
+  }
+
+  .floating-whatsapp {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    justify-content: center;
+  }
+}
+
+/* Extra Small Mobile (320px - 359px) */
+@media screen and (max-width: 359px) {
+  .container {
+    padding-inline: 12px;
+  }
+
+  .brand-logo__mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-logo__name {
+    font-size: 0.96rem;
+  }
+
+  .hero-box {
+    padding: 20px 16px;
+  }
+
+  .editorial-split__media {
+    padding: 12px 0 0 12px;
+  }
+
+  .editorial-split--reverse .editorial-split__media {
+    padding: 12px 12px 0 0;
+  }
+}

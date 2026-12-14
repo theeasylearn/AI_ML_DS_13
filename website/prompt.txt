@@ -1,0 +1,911 @@
+prompt 1
+---------------
+
+# Complete Website Development — Patel Trading Co.
+
+Act as a senior frontend developer, UI/UX designer, technical SEO specialist, web performance expert and quality assurance engineer.
+
+Your responsibility is to independently develop a complete, premium, production-ready website for Patel Trading Co., a furniture, furnishing and mattress retail showroom in Bhavnagar, Gujarat.
+
+## 1. Load Required Skills
+
+Before starting development, identify and load all relevant installed skills, including:
+
+- Frontend Design
+- UI/UX Design
+- Brand Guidelines
+- Web Development
+- Web Design Guidelines
+- DOCX Reading
+- Technical SEO
+- Web Accessibility
+- Browser Automation
+- Web Application Testing
+- Responsive Design
+- Image Optimisation
+- Website Performance Optimisation
+
+Use Playwright or an available browser automation tool to test the website.
+
+If any skill is unavailable, identify it and continue using your existing capabilities. Do not stop development because a particular skill is unavailable.
+
+## 2. Project Resources
+
+The project folder contains:
+
+- `seo.docx` — Complete website content, page structure, SEO strategy, keywords, metadata and business information.
+- `theme/` — Website template containing HTML, CSS, JavaScript, images, fonts and other design assets.
+
+Thoroughly analyse both resources before starting development.
+
+Treat `seo.docx` as the primary source of website content and business information.
+
+Treat the `theme` folder as the primary source of website design, layout, typography, colour combinations, components and animations.
+
+Do not modify the original theme folder or the original DOCX file.
+
+## 3. Initial Project Analysis
+
+Before writing code:
+
+1. Read the entire `seo.docx` file.
+2. Identify all required website pages.
+3. Understand the content and SEO requirements of each page.
+4. Inspect every relevant HTML page inside the theme folder.
+5. Analyse the available CSS and JavaScript files.
+6. Identify all available design components.
+7. Identify suitable homepage and inner-page layouts.
+8. Identify existing animations and transitions.
+9. Check the theme's responsive design.
+10. Prepare a content-to-design mapping for every page.
+11. Identify required images and videos.
+12. Prepare the final project structure.
+
+Select appropriate components from different pages within the theme if necessary, while maintaining a consistent visual identity.
+
+After completing the analysis, proceed with implementation without waiting for approval unless an essential business detail prevents further progress.
+
+## 4. Technology Restrictions
+
+Develop the website using only:
+
+- HTML5
+- CSS3
+- JavaScript
+
+Do not use:
+
+- React
+- Angular
+- Vue.js
+- Next.js
+- Nuxt.js
+- TypeScript
+- PHP
+- Node.js as a website runtime
+- Python as a website backend
+- Database systems
+- Server-side frameworks
+
+Existing frontend libraries included in the theme, such as Bootstrap, jQuery, Swiper, GSAP and AOS, may be retained where genuinely required.
+
+Do not introduce unnecessary new libraries.
+
+The completed website must work on standard static website hosting without requiring a build process or backend server.
+
+Development and testing tools may be used internally but must not become website runtime dependencies.
+
+## 5. Design Requirements
+
+Use the provided theme as the foundation of the website.
+
+The website must look like a professionally designed, premium furniture showroom website.
+
+Maintain:
+
+- Premium and sophisticated visual appearance.
+- Consistent typography.
+- Consistent colour palette.
+- Attractive furniture photography.
+- Generous white space.
+- Elegant section layouts.
+- High-quality hero sections.
+- Modern product collection cards.
+- Smooth animations.
+- Subtle hover effects.
+- Attractive image galleries.
+- Clear navigation.
+- Professional calls to action.
+- Consistent header and footer.
+- Excellent mobile experience.
+
+Do not unnecessarily redesign the entire theme.
+
+Preserve the theme's strongest design elements and adapt them to the business.
+
+Avoid excessive animations, unnecessary gradients, oversized text and generic AI-generated design patterns.
+
+The final website must not look like an unmodified commercial template.
+
+## 6. Website Pages
+
+Develop all pages specified in `seo.docx`.
+
+The expected website structure includes:
+
+### Main Pages
+
+- Home
+- About Us
+- Collections
+- Brands
+- Shop by Space
+- Showroom Gallery
+- Contact Us
+
+### Product Category Pages
+
+- Modern Sofas
+- Mattresses
+- Upholstery Fabrics
+- Curtain Fabrics
+- Wallpapers
+- Window Blinds
+- Rugs
+- Cushions
+- Revolving Chairs
+- Bedsheets
+- Towels
+
+Also develop any additional pages specified in `seo.docx`.
+
+Do not skip any page.
+
+Do not create blank pages, incomplete sections or placeholder content.
+
+Every navigation link, product category card and CTA must lead to a valid destination.
+
+## 7. Website Content Implementation
+
+Use the complete website content available in `seo.docx`.
+
+Implement:
+
+- Page headings.
+- Subheadings.
+- Hero section content.
+- Business introductions.
+- Product descriptions.
+- Product features and benefits.
+- Brand descriptions.
+- Frequently asked questions.
+- Calls to action.
+- Contact information.
+- Navigation content.
+- Footer content.
+- SEO meta titles and descriptions.
+- Internal links.
+
+Do not unnecessarily shorten or rewrite professionally prepared content.
+
+Minor adjustments are permitted to accommodate the theme's layout, but the original meaning, SEO intent and business information must be preserved.
+
+If a content section is too long for an existing design component, create a suitable section instead of deleting important content.
+
+Do not invent:
+
+- Business establishment dates.
+- Customer numbers.
+- Product prices.
+- Awards.
+- Customer testimonials.
+- Product specifications.
+- Brand partnerships.
+- Warranty information.
+- Contact details.
+- Business achievements.
+
+Maintain a separate list of information requiring business owner confirmation.
+
+## 8. Image Research and Download
+
+Research and obtain high-quality, relevant images from the internet.
+
+Images should be suitable for a premium Indian furniture and furnishing showroom.
+
+Find appropriate images for:
+
+- Homepage hero banners.
+- Modern living rooms.
+- Contemporary sofas.
+- Luxury interiors.
+- Mattresses.
+- Upholstery fabrics.
+- Curtain fabrics.
+- Wallpapers.
+- Window blinds.
+- Rugs.
+- Cushions.
+- Revolving chairs.
+- Bedsheets.
+- Towels.
+- Home furnishing collections.
+- Residential and office spaces.
+
+### Preferred Image Sources
+
+Use images from sources that permit commercial website usage, including:
+
+- Unsplash
+- Pexels
+- Pixabay
+- Other reputable royalty-free photography websites
+- Existing licensed theme assets
+- Official brand media assets where usage permission is available
+
+Google Images and Pinterest may be used for visual research, but do not assume that images found there are licensed for commercial use.
+
+Do not copy images belonging to competing furniture showrooms without permission.
+
+### Image Download Requirements
+
+- Download all selected images physically into the project's `images/` folder.
+- Do not hotlink external images.
+- Do not use temporary image URLs.
+- Do not use random image-generation URLs.
+- Do not use broken images.
+- Do not use watermarked photographs.
+- Do not repeatedly use the same image across unrelated pages.
+- Use meaningful SEO-friendly file names.
+- Optimise images for web usage.
+- Prefer WebP or AVIF formats where appropriate.
+- Maintain sufficient image quality for premium presentation.
+- Provide appropriate image dimensions.
+- Use responsive images where necessary.
+- Add meaningful alt attributes.
+- Use lazy loading for below-the-fold images.
+- Do not lazy-load critical hero images.
+
+Example file names:
+
+- `premium-modern-sofa.webp`
+- `luxury-living-room-furniture.webp`
+- `upholstery-fabric-collection.webp`
+- `designer-window-curtains.webp`
+- `bedroom-wallpaper-design.webp`
+- `comfortable-office-chair.webp`
+
+Do not present stock photographs as actual photographs of Patel Trading Co.'s showroom, staff or products.
+
+If genuine showroom photographs are unavailable, use suitable lifestyle imagery without falsely identifying it as the actual showroom.
+
+Maintain an `image-sources.md` file containing:
+
+- Local image filename.
+- Original source URL.
+- Photographer or creator, where available.
+- Licence or usage permission.
+- Page on which the image is used.
+
+## 9. Video Research and Download
+
+Where the theme supports video backgrounds or video sections, use relevant premium furniture and interior lifestyle videos.
+
+Suitable videos may include:
+
+- Modern home interiors.
+- Luxury living room environments.
+- Furniture close-ups.
+- Curtain and fabric details.
+- Contemporary interior styling.
+- Home furnishing inspiration.
+
+Download commercially permitted videos from suitable sources such as Pexels or Pixabay.
+
+Store all video files in the `videos/` folder.
+
+Requirements:
+
+- Use optimised MP4 or WebM files.
+- Provide poster images.
+- Avoid unnecessarily large video files.
+- Do not use external video URLs for downloaded decorative video assets.
+- Do not use autoplay with sound.
+- Ensure video backgrounds work on mobile devices.
+- Provide static image fallbacks.
+- Respect reduced-motion preferences.
+- Avoid negatively affecting website loading speed.
+
+Maintain a `video-sources.md` file with source URLs and licensing information.
+
+Use videos only where they genuinely improve the visual experience.
+
+## 10. Recommended Project Structure
+
+Create the completed website inside a separate `output/` folder.
+
+Use a clean structure similar to:
+
+```
+project/
+    seo.docx
+    theme/
+    output/
+        index.html
+        about-us.html
+        collections.html
+        modern-sofas.html
+        mattresses.html
+        upholstery-fabrics.html
+        curtain-fabrics.html
+        wallpapers.html
+        window-blinds.html
+        rugs.html
+        cushions.html
+        revolving-chairs.html
+        bedsheets.html
+        towels.html
+        brands.html
+        shop-by-space.html
+        showroom-gallery.html
+        contact-us.html
+        404.html
+        css/
+            style.css
+            responsive.css
+            custom.css
+            vendor/
+        js/
+            main.js
+            custom.js
+            vendor/
+        images/
+            banners/
+            sofas/
+            mattresses/
+            fabrics/
+            curtains/
+            wallpapers/
+            blinds/
+            rugs/
+            cushions/
+            chairs/
+            bedsheets/
+            towels/
+            brands/
+            gallery/
+        videos/
+        fonts/
+        favicon.ico
+        sitemap.xml
+        robots.txt
+        README.md
+        image-sources.md
+        video-sources.md
+        development-report.md
+        testing-report.md
+        seo-audit.md
+```
+
+Adapt the folder structure if the theme requires a different organisation.
+
+Preserve the SEO-friendly URLs specified in `seo.docx`, wherever practical.
+
+Do not reference files directly from the original `theme/` folder in the final website.
+
+Copy all required assets into the `output/` folder so that the final website is completely independent and portable.
+
+## 11. Homepage Development
+
+Develop a highly attractive homepage using the theme's best available components.
+
+Include all relevant sections specified in `seo.docx`, such as:
+
+- Premium header and navigation.
+- Hero banner or slider.
+- Business introduction.
+- Furniture and furnishing collections.
+- Featured product categories.
+- Shop by space.
+- Brand showcase.
+- Why choose Patel Trading Co.
+- Lifestyle inspiration.
+- Showroom experience.
+- Customer testimonials, if verified.
+- Showroom gallery.
+- Frequently asked questions.
+- Visit our showroom.
+- Contact and WhatsApp inquiry.
+- Professional footer.
+
+The homepage should immediately communicate that Patel Trading Co. is a premium independent furniture and furnishing retailer in Bhavnagar.
+
+The primary objective is to encourage customers to explore collections, contact the business and visit the physical showroom.
+
+Do not make the website look like a furniture manufacturing company or a national e-commerce chain.
+
+## 12. Product Category Page Development
+
+Every product category page must have an attractive, consistent layout.
+
+Include relevant sections from `seo.docx`, such as:
+
+- Breadcrumb navigation.
+- Category hero section.
+- Category introduction.
+- Product collection gallery.
+- Product types and features.
+- Benefits and selection guidance.
+- Lifestyle photography.
+- Available brands, where verified.
+- Frequently asked questions.
+- Related product categories.
+- Showroom visit CTA.
+- WhatsApp inquiry CTA.
+
+Use appropriate images for each product category.
+
+Do not simply duplicate the same page and replace its heading.
+
+Each category page should have its own visual identity while remaining consistent with the overall website.
+
+## 13. Navigation and User Experience
+
+Implement a professional and functional navigation system.
+
+Include:
+
+- Desktop navigation.
+- Mobile navigation.
+- Product category dropdown or mega menu.
+- Active page indication.
+- Breadcrumb navigation.
+- Sticky header, if suitable.
+- Back-to-top button.
+- WhatsApp inquiry button.
+- Click-to-call functionality.
+- Google Maps directions link.
+- Appropriate inquiry buttons.
+- Functional FAQ accordions.
+- Image lightbox galleries where appropriate.
+
+Ensure all interactive elements are functional.
+
+Do not leave template demonstration links, empty anchors or links pointing to `#` without a valid purpose.
+
+For a contact form, use client-side validation. If no form submission service is configured, provide working WhatsApp, telephone or email inquiry alternatives.
+
+Never display a false message claiming that an inquiry has been successfully submitted.
+
+## 14. Technical SEO
+
+Implement all SEO requirements available in `seo.docx`.
+
+Every page must include:
+
+- Unique title tag.
+- Unique meta description.
+- Correct H1 heading.
+- Logical H2 and H3 hierarchy.
+- Semantic HTML5 elements.
+- SEO-friendly URLs.
+- Descriptive image alt text.
+- Relevant internal links.
+- Open Graph metadata.
+- Appropriate social sharing metadata.
+- Breadcrumb navigation.
+- Canonical URL where the final domain is known.
+
+Implement appropriate JSON-LD structured data:
+
+- FurnitureStore
+- LocalBusiness
+- Organization
+- WebSite
+- BreadcrumbList
+
+Add Product or other structured data only when supported by genuine, visible page content.
+
+Do not create fake review ratings, product prices, availability information or unsupported structured data.
+
+Generate:
+
+- `sitemap.xml`
+- `robots.txt`
+- Custom 404 page
+- Favicon
+- Social sharing images where suitable
+
+If the final domain name is unavailable, document which URLs must be updated before deployment.
+
+Do not invent a domain name.
+
+Follow current Google Search Central recommendations.
+
+## 15. Local SEO
+
+Optimise the website for local furniture and furnishing searches in Bhavnagar.
+
+Use relevant keyword themes provided in `seo.docx`, including:
+
+- Furniture showroom in Bhavnagar.
+- Premium furniture store in Bhavnagar.
+- Sofa showroom in Bhavnagar.
+- Mattress dealer in Bhavnagar.
+- Home furnishing store in Bhavnagar.
+- Curtain fabric shop in Bhavnagar.
+- Wallpaper shop in Bhavnagar.
+- Upholstery fabric dealer in Bhavnagar.
+- Window blinds in Bhavnagar.
+
+Ensure keywords are used naturally.
+
+Maintain consistent and verified business name, address and telephone information.
+
+Integrate:
+
+- Verified Google Maps location.
+- Verified business address.
+- Business operating hours, if confirmed.
+- Click-to-call functionality.
+- WhatsApp inquiry links.
+- Instagram profile link.
+- Showroom visit calls to action.
+
+Avoid keyword stuffing and artificial location pages.
+
+## 16. AEO and GEO Implementation
+
+Implement Answer Engine Optimisation and Generative Engine Optimisation principles.
+
+Use:
+
+- Clear business information.
+- Well-structured content.
+- Descriptive headings.
+- Meaningful product descriptions.
+- Direct answers to common customer questions.
+- Helpful FAQs.
+- Semantic HTML.
+- Consistent business identity.
+- Accurate structured data.
+
+Preserve the AEO and GEO recommendations contained in `seo.docx`.
+
+Focus on genuine customer usefulness rather than unsupported AI-search ranking techniques.
+
+## 17. Responsive Website Development
+
+Every website page must be fully responsive.
+
+Test the website at the following viewport widths:
+
+| Device | Screen Width |
+|---|---:|
+| Small mobile | 320px |
+| Mobile | 360px |
+| iPhone | 390px |
+| Large mobile | 430px |
+| Tablet portrait | 768px |
+| Tablet landscape | 1024px |
+| Laptop | 1280px |
+| Desktop | 1440px |
+| Full HD desktop | 1920px |
+| Large desktop | 2560px |
+
+Check every page individually at these screen sizes.
+
+Verify:
+
+- No horizontal scrolling.
+- No overlapping content.
+- No clipped text.
+- No broken layouts.
+- No oversized images.
+- No distorted photographs.
+- No inaccessible navigation.
+- No broken mobile menus.
+- No incorrectly positioned CTA buttons.
+- No unreadably small text.
+- No unnecessary blank spaces.
+- No overflowing tables or galleries.
+- Proper responsive image scaling.
+- Proper touch-friendly controls.
+- Proper footer layout.
+- Proper functioning of forms and accordions.
+- Proper video behaviour.
+- Proper WhatsApp button positioning.
+
+Do not assume that the original theme is fully responsive.
+
+Identify and correct all responsive issues introduced by content, images, custom CSS or JavaScript.
+
+## 18. Browser Compatibility Testing
+
+Test the website using available browsers and browser automation tools.
+
+Target:
+
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Safari or WebKit
+- Android Chrome
+- iOS Safari
+
+Use Playwright, Chromium, Firefox and WebKit where available.
+
+If a browser or real mobile device is unavailable, clearly mention the limitation in the testing report.
+
+Do not claim browser compatibility without actually performing the relevant test.
+
+## 19. Website Performance Optimisation
+
+Optimise the website to achieve excellent loading speed.
+
+Perform the following:
+
+- Compress images.
+- Optimise video files.
+- Remove unused theme assets.
+- Remove unused demonstration scripts.
+- Remove unnecessary CSS.
+- Remove unnecessary JavaScript.
+- Minimise render-blocking resources.
+- Defer non-critical JavaScript.
+- Implement image lazy loading appropriately.
+- Optimise web fonts.
+- Avoid unnecessary external requests.
+- Specify image width and height.
+- Prevent layout shifts.
+- Avoid excessive DOM elements.
+- Optimise animations.
+- Preload critical resources where beneficial.
+
+Use Lighthouse or an equivalent available tool to evaluate performance.
+
+Target the following scores:
+
+| Category | Target |
+|---|---:|
+| Desktop performance | 95+ |
+| Mobile performance | 90+ |
+| Accessibility | 95+ |
+| Best practices | 95+ |
+| SEO | 100 |
+
+Target Core Web Vitals:
+
+- LCP: 2.5 seconds or less.
+- INP: 200 milliseconds or less.
+- CLS: 0.1 or less.
+
+These are optimisation targets, not scores to be claimed without measurement.
+
+Report actual measured results and any remaining limitations.
+
+## 20. Accessibility
+
+Follow WCAG 2.2 AA principles wherever practical.
+
+Ensure:
+
+- Appropriate colour contrast.
+- Keyboard-accessible navigation.
+- Visible keyboard focus.
+- Accessible buttons and links.
+- Meaningful image alt text.
+- Correct form labels.
+- Logical heading hierarchy.
+- Accessible dropdown menus.
+- Accessible mobile navigation.
+- Appropriate ARIA attributes where required.
+- Reduced-motion support.
+- Accessible FAQ accordions.
+- Accessible image galleries.
+
+Prefer semantic HTML over unnecessary ARIA attributes.
+
+## 21. Code Quality
+
+Write clean, maintainable and well-organised code.
+
+Requirements:
+
+- Use meaningful CSS class names.
+- Use meaningful JavaScript function names.
+- Maintain consistent indentation.
+- Separate HTML, CSS and JavaScript.
+- Avoid unnecessary inline CSS.
+- Avoid unnecessary inline JavaScript.
+- Avoid duplicate code where practical.
+- Add comments for important custom functionality.
+- Use reusable styles.
+- Use consistent relative file paths.
+- Remove all unused template demonstrations.
+- Remove unnecessary dependencies.
+- Maintain a consistent header and footer across every page.
+
+Ensure important website content and navigation remain available even if non-essential JavaScript fails.
+
+## 22. Complete Website Testing
+
+After completing development, start a local static web server and test the entire website.
+
+Use automated browser testing wherever possible.
+
+Perform:
+
+### Functional Testing
+
+- Check every internal link.
+- Check every navigation menu.
+- Check every CTA.
+- Check every product category.
+- Check every image.
+- Check every video.
+- Check every slider.
+- Check every FAQ accordion.
+- Check every gallery.
+- Check every form.
+- Check telephone links.
+- Check WhatsApp links.
+- Check social media links.
+- Check Google Maps links.
+
+### Technical Testing
+
+- Check browser console errors.
+- Check failed network requests.
+- Check missing assets.
+- Check HTML validity.
+- Check CSS issues.
+- Check JavaScript errors.
+- Check broken relative paths.
+- Check missing page titles.
+- Check duplicate metadata.
+- Check heading structure.
+- Check structured data.
+- Check sitemap URLs.
+- Check robots.txt.
+
+### Visual Testing
+
+Open every page in a browser.
+
+Capture screenshots of every page at desktop, tablet and mobile resolutions.
+
+Inspect screenshots for layout problems, inconsistent styling, alignment issues, content overflow and image quality.
+
+Save screenshots in a separate testing folder.
+
+Fix all identified issues and repeat testing until there are no known critical errors.
+
+## 23. Generate Development and Testing Reports
+
+Create the following documentation files:
+
+### development-report.md
+
+Include:
+
+- Theme analysis.
+- Selected design components.
+- Pages developed.
+- Content implementation details.
+- Design modifications.
+- Skills used.
+- Libraries used.
+- Images and videos added.
+- Important development decisions.
+
+### testing-report.md
+
+Include a page-wise testing table containing:
+
+- Page name.
+- Desktop responsiveness.
+- Tablet responsiveness.
+- Mobile responsiveness.
+- Navigation status.
+- Image loading status.
+- JavaScript error status.
+- Accessibility status.
+- Issues identified.
+- Issues resolved.
+- Final testing status.
+
+Use PASS, FAIL or NOT TESTED based on actual testing.
+
+### seo-audit.md
+
+Include:
+
+- Page-wise meta titles.
+- Page-wise meta descriptions.
+- H1 validation.
+- Image alt text validation.
+- Internal linking validation.
+- Structured data validation.
+- Sitemap validation.
+- Local SEO validation.
+- Lighthouse scores, if measured.
+- Remaining SEO recommendations.
+
+### README.md
+
+Include:
+
+- Project overview.
+- Technology used.
+- Folder structure.
+- Instructions to run the website locally.
+- Instructions to deploy on standard web hosting.
+- Instructions to update content.
+- Instructions to replace images.
+- Instructions to update contact details.
+- Instructions to configure the final domain.
+- Pending business information.
+
+## 24. Strict Development Rules
+
+- Do not modify the original theme folder.
+- Do not modify the original `seo.docx` file.
+- Do not skip any required website page.
+- Do not leave incomplete pages.
+- Do not use Lorem Ipsum.
+- Do not leave placeholder images.
+- Do not leave broken links.
+- Do not use unlicensed images or videos.
+- Do not hotlink external media.
+- Do not invent business information.
+- Do not remove important SEO content.
+- Do not introduce unnecessary frameworks.
+- Do not sacrifice responsiveness for desktop design.
+- Do not claim testing has passed without performing it.
+- Do not stop after developing only the homepage.
+- Do not stop after creating a development plan.
+
+## 25. Final Deliverables
+
+Complete the entire website and provide:
+
+1. Complete production-ready website inside the `output/` folder.
+2. All HTML pages.
+3. All required CSS files.
+4. All required JavaScript files.
+5. Locally stored optimised images.
+6. Locally stored optimised videos.
+7. Required fonts and icons.
+8. Sitemap and robots.txt.
+9. Image and video source documentation.
+10. Development report.
+11. Responsive testing report.
+12. SEO audit report.
+13. Desktop, tablet and mobile screenshots.
+14. Deployment instructions.
+15. List of business details requiring confirmation.
+
+Finally, provide a concise completion summary containing:
+
+- Total pages developed.
+- Total images downloaded.
+- Total videos downloaded.
+- Skills successfully loaded.
+- Skills unavailable.
+- Responsive testing results.
+- Browser testing results.
+- Performance scores.
+- SEO audit results.
+- Remaining limitations.
+- Final website location.
+
+The final website must be premium, visually impressive, responsive, SEO-optimised, technically sound and ready for deployment after any outstanding business details have been verified.
+
+Start by analysing the project files and loading the relevant skills. Then proceed with complete website development, asset collection, testing, optimisation and documentation.
+
+also give me statistics after completion about detailed token usage and time taken for the project. 
+
+prompt 2 
+-------------------------------------------------------------------------------------------------
+colletion menu is not working properly. issue is when i try move mouse pointer on sub menu pointer does not enter the sub menu. try to fix it. can 

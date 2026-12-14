@@ -1,0 +1,1 @@
+(function(){System.register([`./630ba094-legacy.Bxp-HFLD.js`,`./app-legacy.8upL6AUx.js`],function(e,t){"use strict";var n,r,i;return{setters:[function(e){n=e.ct,r=e.st},function(e){i=e.c}],execute:function(){e(`t`,r({displayName:`Captcha`,load:()=>n(()=>i(()=>t.import(`./7d9fe557-legacy.BHvRwQhv.js`),void 0))}))}}})})();

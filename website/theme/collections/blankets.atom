@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://matres-theme.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="all.html"/>
+  <link rel="self" type="application/atom+xml" href="blankets.atom"/>
+  <title>Matres-theme (password:1)</title>
+  <updated>2020-09-02T08:59:39-04:00</updated>
+  <author>
+    <name>Matres-theme (password:1)</name>
+  </author>
+  <entry>
+    <id>https://matres-theme.myshopify.com/products/5717759918248</id>
+    <published>2020-09-02T08:59:39-04:00</published>
+    <updated>2020-09-02T08:59:39-04:00</updated>
+    <link rel="alternate" type="text/html" href="../products/plain-blanket.html"/>
+    <title>Plain Blanket</title>
+    <s:type>Blanket</s:type>
+    <s:vendor>Bluedio</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="../../cdn.shopify.com/s/files/1/0454/2477/1240/products/Product131475.jpg?v=1599110096"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bluedio<br>
+        <strong>Type: </strong>Blanket<br>
+        <strong>Price: </strong>
+            386.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">A mattress is a big, flat pad that is placed on top of a bed to improve the comfort of sleeping. A comfortable mattress may make or break how you feel when you wake up. It gives adequate support for your back, neck, spine, and legs. A decent mattress is an excellent investment that, if properly cared for, will last for many years. All of your day's stress will melt away as you unwind on this mattress.</span></p>
+<p><b>Benefits of a Mattress:</b></p>
+<p><b>Pressure Relief:<span> </span></b><span style="font-weight: 400;">Memory Foam is one of the best materials for alleviating pain in sensitive pressure points. These beds avoid impact and pressure building on the shoulders, hips, and knees by softening the body and adjusting to its contour.</span></p>
+<p><b>Hypoallergenic:</b><span style="font-weight: 400;">  Memory foam mattresses are usually made with hypoallergenic and dust-mite-resistant materials. This is always a great option, especially if you suffer from allergies or other respiratory concerns. </span></p>
+<p><b>Motion Isolation:<span> </span></b><span style="font-weight: 400;">Memory foam is a fantastic choice for couples because it effectively isolates motion. As a consequence, you can miss your partner tossing and turning on the other side of the bed.</span></p>
+<p><b>Specification: </b></p>
+<p><span style="font-weight: 400;">Multi-layered Support: With three layers of soft foam, Body-IQ Orthopedic Memory Foam, and high-resilience foam, we provide the ideal balance of support and comfort for everyone. abrasion- and pilling-resistant, breathable, and machine-washable outer cover. The outer cover is comprised of breathable fabric that wicks moisture and dries rapidly. With a zip, it is simply removed so that it may be cleaned.</span></p>
+<quillbot-extension-portal></quillbot-extension-portal></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>$300 - $500</s:tag>
+    <s:tag>8</s:tag>
+    <s:tag>Blanket</s:tag>
+    <s:tag>Bluedio</s:tag>
+    <s:tag>Velvet</s:tag>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717759918248</id>
+      <title>Modern / Velvet / Throw Blanket</title>
+      <s:price currency="USD">386.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

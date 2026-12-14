@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://matres-theme.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="all.html"/>
+  <link rel="self" type="application/atom+xml" href="pillows.atom"/>
+  <title>Matres-theme (password:1)</title>
+  <updated>2020-09-02T08:59:51-04:00</updated>
+  <author>
+    <name>Matres-theme (password:1)</name>
+  </author>
+  <entry>
+    <id>https://matres-theme.myshopify.com/products/5717760770216</id>
+    <published>2020-09-02T08:59:51-04:00</published>
+    <updated>2020-09-02T08:59:51-04:00</updated>
+    <link rel="alternate" type="text/html" href="../products/umang-pillow.html"/>
+    <title>Umang Pillow</title>
+    <s:type>Pillow</s:type>
+    <s:vendor>Skullcandy</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="../../cdn.shopify.com/s/files/1/0454/2477/1240/products/Product9_d11dc8b3-2ac5-4a8d-b1b0-fd7babcd2c873aba.jpg?v=1599110334"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Skullcandy<br>
+        <strong>Type: </strong>Pillow<br>
+        <strong>Price: </strong>
+            225.00 - 239.00
+            <a href="../products/umang-pillow.html">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">A mattress is a big, flat pad that is placed on top of a bed to improve the comfort of sleeping. A comfortable mattress may make or break how you feel when you wake up. It gives adequate support for your back, neck, spine, and legs. A decent mattress is an excellent investment that, if properly cared for, will last for many years. All of your day's stress will melt away as you unwind on this mattress.</span></p>
+<p><b>Benefits of a Mattress:</b></p>
+<p><b>Pressure Relief:<span> </span></b><span style="font-weight: 400;">Memory Foam is one of the best materials for alleviating pain in sensitive pressure points. These beds avoid impact and pressure building on the shoulders, hips, and knees by softening the body and adjusting to its contour.</span></p>
+<p><b>Hypoallergenic:</b><span style="font-weight: 400;">  Memory foam mattresses are usually made with hypoallergenic and dust-mite-resistant materials. This is always a great option, especially if you suffer from allergies or other respiratory concerns. </span></p>
+<p><b>Motion Isolation:<span> </span></b><span style="font-weight: 400;">Memory foam is a fantastic choice for couples because it effectively isolates motion. As a consequence, you can miss your partner tossing and turning on the other side of the bed.</span></p>
+<p><b>Specification: </b></p>
+<p><span style="font-weight: 400;">Multi-layered Support: With three layers of soft foam, Body-IQ Orthopedic Memory Foam, and high-resilience foam, we provide the ideal balance of support and comfort for everyone. abrasion- and pilling-resistant, breathable, and machine-washable outer cover. The outer cover is comprised of breathable fabric that wicks moisture and dries rapidly. With a zip, it is simply removed so that it may be cleaned.</span></p>
+<quillbot-extension-portal></quillbot-extension-portal></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>$200 - $300</s:tag>
+    <s:tag>6</s:tag>
+    <s:tag>Pillow</s:tag>
+    <s:tag>Sateen</s:tag>
+    <s:tag>Skullcandy</s:tag>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760770216</id>
+      <title>6 / Sateen / Rectangular</title>
+      <s:price currency="USD">225.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760770216</id>
+      <title>8 / Sateen / Rectangular</title>
+      <s:price currency="USD">239.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://matres-theme.myshopify.com/products/5717760671912</id>
+    <published>2020-09-02T08:59:50-04:00</published>
+    <updated>2020-09-02T08:59:50-04:00</updated>
+    <link rel="alternate" type="text/html" href="../products/throw-pillow-cushion.html"/>
+    <title>Throw Pillow Cushion</title>
+    <s:type>Cushion</s:type>
+    <s:vendor>Skullcandy</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="../../cdn.shopify.com/s/files/1/0454/2477/1240/products/Product10_2cf6343b-eeb7-43b1-b418-2e4a65e3169d4d79.jpg?v=1599110363"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Skullcandy<br>
+        <strong>Type: </strong>Cushion<br>
+        <strong>Price: </strong>
+            769.00 - 899.00
+            <a href="../products/throw-pillow-cushion.html">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">A mattress is a big, flat pad that is placed on top of a bed to improve the comfort of sleeping. A comfortable mattress may make or break how you feel when you wake up. It gives adequate support for your back, neck, spine, and legs. A decent mattress is an excellent investment that, if properly cared for, will last for many years. All of your day's stress will melt away as you unwind on this mattress.</span></p>
+<p><b>Benefits of a Mattress:</b></p>
+<p><b>Pressure Relief:<span> </span></b><span style="font-weight: 400;">Memory Foam is one of the best materials for alleviating pain in sensitive pressure points. These beds avoid impact and pressure building on the shoulders, hips, and knees by softening the body and adjusting to its contour.</span></p>
+<p><b>Hypoallergenic:</b><span style="font-weight: 400;">  Memory foam mattresses are usually made with hypoallergenic and dust-mite-resistant materials. This is always a great option, especially if you suffer from allergies or other respiratory concerns. </span></p>
+<p><b>Motion Isolation:<span> </span></b><span style="font-weight: 400;">Memory foam is a fantastic choice for couples because it effectively isolates motion. As a consequence, you can miss your partner tossing and turning on the other side of the bed.</span></p>
+<p><b>Specification: </b></p>
+<p><span style="font-weight: 400;">Multi-layered Support: With three layers of soft foam, Body-IQ Orthopedic Memory Foam, and high-resilience foam, we provide the ideal balance of support and comfort for everyone. abrasion- and pilling-resistant, breathable, and machine-washable outer cover. The outer cover is comprised of breathable fabric that wicks moisture and dries rapidly. With a zip, it is simply removed so that it may be cleaned.</span></p>
+<quillbot-extension-portal></quillbot-extension-portal></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>$700 - $1000</s:tag>
+    <s:tag>6</s:tag>
+    <s:tag>Cushion</s:tag>
+    <s:tag>Skullcandy</s:tag>
+    <s:tag>Velvet</s:tag>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760671912</id>
+      <title>6 / Velvet / Rectangle</title>
+      <s:price currency="USD">769.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760671912</id>
+      <title>8 / Velvet / Rectangle</title>
+      <s:price currency="USD">899.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://matres-theme.myshopify.com/products/5717760606376</id>
+    <published>2020-09-02T08:59:48-04:00</published>
+    <updated>2020-09-02T08:59:48-04:00</updated>
+    <link rel="alternate" type="text/html" href="../products/standard-fibre-pillow.html"/>
+    <title>Standard Fibre Pillow</title>
+    <s:type>Pillow</s:type>
+    <s:vendor>Bluedio</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="../../cdn.shopify.com/s/files/1/0454/2477/1240/products/Product122db1.jpg?v=1599110260"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bluedio<br>
+        <strong>Type: </strong>Pillow<br>
+        <strong>Price: </strong>
+            329.00 - 498.00
+            <a href="../products/standard-fibre-pillow.html">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">A mattress is a big, flat pad that is placed on top of a bed to improve the comfort of sleeping. A comfortable mattress may make or break how you feel when you wake up. It gives adequate support for your back, neck, spine, and legs. A decent mattress is an excellent investment that, if properly cared for, will last for many years. All of your day's stress will melt away as you unwind on this mattress.</span></p>
+<p><b>Benefits of a Mattress:</b></p>
+<p><b>Pressure Relief:<span> </span></b><span style="font-weight: 400;">Memory Foam is one of the best materials for alleviating pain in sensitive pressure points. These beds avoid impact and pressure building on the shoulders, hips, and knees by softening the body and adjusting to its contour.</span></p>
+<p><b>Hypoallergenic:</b><span style="font-weight: 400;">  Memory foam mattresses are usually made with hypoallergenic and dust-mite-resistant materials. This is always a great option, especially if you suffer from allergies or other respiratory concerns. </span></p>
+<p><b>Motion Isolation:<span> </span></b><span style="font-weight: 400;">Memory foam is a fantastic choice for couples because it effectively isolates motion. As a consequence, you can miss your partner tossing and turning on the other side of the bed.</span></p>
+<p><b>Specification: </b></p>
+<p><span style="font-weight: 400;">Multi-layered Support: With three layers of soft foam, Body-IQ Orthopedic Memory Foam, and high-resilience foam, we provide the ideal balance of support and comfort for everyone. abrasion- and pilling-resistant, breathable, and machine-washable outer cover. The outer cover is comprised of breathable fabric that wicks moisture and dries rapidly. With a zip, it is simply removed so that it may be cleaned.</span></p>
+<quillbot-extension-portal></quillbot-extension-portal></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>$300 - $500</s:tag>
+    <s:tag>6</s:tag>
+    <s:tag>Bluedio</s:tag>
+    <s:tag>Microfibre</s:tag>
+    <s:tag>Pillow</s:tag>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760606376</id>
+      <title>6 / Microfibre / Rectangle</title>
+      <s:price currency="USD">329.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717760606376</id>
+      <title>4 / Microfibre / Rectangle</title>
+      <s:price currency="USD">498.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://matres-theme.myshopify.com/products/5717758673064</id>
+    <published>2020-09-02T08:59:12-04:00</published>
+    <updated>2020-09-02T08:59:12-04:00</updated>
+    <link rel="alternate" type="text/html" href="../products/cotton-striped-pillows.html"/>
+    <title>Cotton Striped Pillows</title>
+    <s:type>Pillow</s:type>
+    <s:vendor>Recron</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="../../cdn.shopify.com/s/files/1/0454/2477/1240/products/Product11cbea.jpg?v=1599109612"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Recron<br>
+        <strong>Type: </strong>Pillow<br>
+        <strong>Price: </strong>
+            329.00 - 479.00
+            <a href="../products/cotton-striped-pillows.html">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">A mattress is a big, flat pad that is placed on top of a bed to improve the comfort of sleeping. A comfortable mattress may make or break how you feel when you wake up. It gives adequate support for your back, neck, spine, and legs. A decent mattress is an excellent investment that, if properly cared for, will last for many years. All of your day's stress will melt away as you unwind on this mattress.</span></p>
+<p><b>Benefits of a Mattress:</b></p>
+<p><b>Pressure Relief:<span> </span></b><span style="font-weight: 400;">Memory Foam is one of the best materials for alleviating pain in sensitive pressure points. These beds avoid impact and pressure building on the shoulders, hips, and knees by softening the body and adjusting to its contour.</span></p>
+<p><b>Hypoallergenic:</b><span style="font-weight: 400;">  Memory foam mattresses are usually made with hypoallergenic and dust-mite-resistant materials. This is always a great option, especially if you suffer from allergies or other respiratory concerns. </span></p>
+<p><b>Motion Isolation:<span> </span></b><span style="font-weight: 400;">Memory foam is a fantastic choice for couples because it effectively isolates motion. As a consequence, you can miss your partner tossing and turning on the other side of the bed.</span></p>
+<p><b>Specification: </b></p>
+<p><span style="font-weight: 400;">Multi-layered Support: With three layers of soft foam, Body-IQ Orthopedic Memory Foam, and high-resilience foam, we provide the ideal balance of support and comfort for everyone. abrasion- and pilling-resistant, breathable, and machine-washable outer cover. The outer cover is comprised of breathable fabric that wicks moisture and dries rapidly. With a zip, it is simply removed so that it may be cleaned.</span></p>
+<quillbot-extension-portal></quillbot-extension-portal></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>$300 - $500</s:tag>
+    <s:tag>4</s:tag>
+    <s:tag>Cotton</s:tag>
+    <s:tag>Pillow</s:tag>
+    <s:tag>Recron</s:tag>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717758673064</id>
+      <title>4 / Cotton / Laminated</title>
+      <s:price currency="USD">329.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://matres-theme.myshopify.com/products/5717758673064</id>
+      <title>6 / Cotton / Laminated</title>
+      <s:price currency="USD">479.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

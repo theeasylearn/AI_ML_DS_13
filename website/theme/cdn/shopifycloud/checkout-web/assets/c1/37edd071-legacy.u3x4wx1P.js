@@ -1,0 +1,2 @@
+(function(){System.register([`./630ba094-legacy.Bxp-HFLD.js`,`./app-legacy.8upL6AUx.js`,`./6ec9a0fa-legacy.yEn3U-HU.js`],function(e,t){"use strict";var n,r,i,a;function o({children:e}){return r(`span`,{className:n(a.Truncate),children:e})}return e(`t`,o),{setters:[function(e){n=e.xt,r=e.yt},function(e){},function(e){}],execute:function(){i=document.createElement(`style`),i.textContent=`.rermvf1{text-overflow:ellipsis}
+/*$vite$:1*/`,document.head.appendChild(i),a={Truncate:`rermvf1 rermvf0 _1fragemup _1fragemv4 _1fragem5u _1fragem13a`}}}})})();
