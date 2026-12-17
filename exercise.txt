@@ -271,6 +271,13 @@ create module communicator which has below methods
         deduct credit variable as per value given above 
     initial credit value will be 10
 
+create a package india 
+    it has 4 sub package 
+        east, west, north, south 
+        each package has module called states.py which has function getState() which returns state of particular zone 
+        it has also hasState(state_name) it check whether given state_name is exist in particular zone or not. return true if state_name found in zone other return false 
+create file package_demo.py file which use all above modules and their methods
+
 Exception handling 
 ------------------------------------------------
 1) write a program to make sum of two list into third list. make sure both list are of same size. 
